@@ -12,7 +12,7 @@ function getRetainerNumber(): 1 | 2 {
 
 function isRetainerTime(): boolean {
 	const now = new Date();
-	return now.getHours() === NOTIFY_HOUR && now.getMinutes() >= NOTIFY_MINUTE;
+	return now.getHours() >= NOTIFY_HOUR && now.getMinutes() >= NOTIFY_MINUTE;
 }
 
 async function readLastNotifiedDay(): Promise<number | null> {
